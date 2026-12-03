@@ -1,8 +1,11 @@
-# ThreatStrike Legion - Full Tool List
+# ThreatStrike Legion tool list
 
-86 tools across 15 categories (69 offensive, 17 defensive), every one a real
-form with the real flags exposed. Install any of them with one click from the
-in-app Tool Status page.
+All 86 tools in the app: 69 offensive and 17 defensive, in 15 categories. This
+list matches v0.6.1.
+
+Legion doesn't bundle the tools. The Tool Status page checks which ones you
+have and can install the rest. Five of them only run on Linux and are marked
+below.
 
 ---
 
@@ -37,7 +40,7 @@ in-app Tool Status page.
 
 ### Vuln Scanning (12)
 - **nuclei** - Template-based vulnerability scanner
-- **XSStrike** - Advanced XSS detection and exploitation
+- **XSStrike** - XSS detection and exploitation
 - **trufflehog** - Secrets scanning across git history and filesystems
 - **sqlmap** - SQL injection
 - **dalfox** - XSS scanner
@@ -67,11 +70,11 @@ in-app Tool Status page.
 
 ### Post Exploitation (7)
 - **impacket** - Windows / AD attack suite
-- **nxc / crackmapexec** - AD swiss-army knife (NetExec)
+- **nxc / crackmapexec** - Active Directory testing (NetExec)
 - **evil-winrm** - WinRM shell
 - **smbclient** - SMB client
 - **chisel** - Fast TCP/UDP tunnel over HTTP
-- **ligolo-ng** - Advanced tunneling / pivoting
+- **ligolo-ng** - Tunneling / pivoting
 - **Payloads** - Downloader for linpeas, winpeas, and pspy
 
 ### Exploitation (1)
@@ -89,9 +92,9 @@ in-app Tool Status page.
 ### Wireless (6)
 - **aircrack-ng** - WPA/WPA2 PSK crack from capture
 - **airodump-ng** - AP scan and handshake capture
-- **hcxdumptool** - Modern PMKID and 4-way handshake capture
-- **wifite** - Automated WPA/WPS cracking driver
-- **bettercap** - Wi-Fi and BLE recon / MITM swiss-army
+- **hcxdumptool** - PMKID and 4-way handshake capture (Linux only)
+- **wifite** - Automated WPA/WPS cracking (Linux only)
+- **bettercap** - Wi-Fi and BLE recon, MITM
 - **bluetoothctl** - Bluetooth scan and pair (Linux only)
 
 ### Cloud (3)
@@ -103,18 +106,18 @@ in-app Tool Status page.
 
 ## Blue Team (17)
 
-### DFIR (3)
+### DFIR (4)
 - **volatility3** - Memory forensics
 - **sleuthkit** (fls) - Disk filesystem walk
-- **log2timeline.py** (plaso) - Forensic timeline construction
+- **log2timeline.py** (plaso) - Forensic timeline construction (Linux only)
+- **evtx_dump** - Windows event log parser and exporter
 
-### Threat Hunting (6)
+### Threat Hunting (5)
 - **yara** - Pattern matching
 - **sigma-cli** - Detection-rule conversion
 - **chainsaw** - Windows event-log hunt
 - **hayabusa** - Windows event timeline
-- **Zircolite** - Fast SIGMA-based detection on Windows event logs
-- **evtx_dump** - Windows event log parser and exporter
+- **Zircolite** - Sigma-based detection on Windows event logs
 
 ### Network Defense (3)
 - **suricata** - IDS replay on pcap
@@ -132,8 +135,8 @@ in-app Tool Status page.
 
 ## Bundled wordlists
 
-Six curated wordlists ship inside the app and appear in a dropdown right in the
-tool forms (ffuf, gobuster, hashcat, john, hydra, and more):
+Six wordlists ship with the app. Pick them from a dropdown in the tool forms
+(ffuf, gobuster, hashcat, john, hydra and others):
 
 - **web-common.txt** - Common web paths and files
 - **web-raft-small.txt** - RAFT small web content
@@ -142,10 +145,13 @@ tool forms (ffuf, gobuster, hashcat, john, hydra, and more):
 - **users-top-shortlist.txt** - Top usernames (shortlist)
 - **pass-common.txt** - Common passwords
 
-### Plus the full Kali wordlist set (one click)
+### More wordlists
 
-The Tool Status page has a one-click **Kali Wordlists** download that pulls the entire SecLists collection (over **6,000 wordlists** covering web content, DNS, usernames, passwords, fuzzing, and more) plus **rockyou.txt** (about 14.3 million passwords), roughly 1 GB total. Once downloaded, every tool form and the AI agent can use them automatically.
+The **Kali Wordlists** button on the Tool Status page downloads the
+[SecLists](https://github.com/danielmiessler/SecLists) collection and
+`rockyou.txt`. It's about a 1 GB download, saved to `~/.threatstrike/wordlists`.
+After that, the tool forms and the AI agent can use them.
 
 ---
 
-**More coming soon. Email security@threatstrike.ai to request one.**
+Want a tool added? [Open a feature request](https://github.com/AquaLaminated/threatstrike-legion/issues/new/choose).
