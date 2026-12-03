@@ -2,42 +2,42 @@
 
 ## Reporting a vulnerability
 
-If you believe you've found a security vulnerability in ThreatStrike Legion,
-please report it privately to:
+If you've found a security problem in ThreatStrike Legion, please email us
+privately at:
 
 **security@threatstrike.ai**
 
 PGP key available on request.
 
-**Please don't** open a public GitHub issue for security reports. Public
-disclosure before a fix is shipped puts other users at risk.
+**Please don't** open a public GitHub issue. Posting the details before there's a
+fix puts other users at risk.
 
 ## What to include
 
-- A description of the issue and its impact.
+- What the problem is and what someone could do with it.
 - Steps to reproduce.
 - The affected version (visible in **Settings → About** inside the app).
 - Your OS and version.
-- Any logs, screenshots, or PoC code that helps.
+- Any logs, screenshots or proof-of-concept code that helps. Remove client data
+  first.
 
 ## What to expect
 
-- **Acknowledgement** within 72 hours.
-- **Triage** (severity assessment + tentative fix timeline) within 7 days.
-- **Fix** shipped in a point release with a credit to you in the release
-  notes, unless you'd prefer to stay anonymous.
+- **A reply** within 72 hours.
+- **A severity rating and a rough fix date** within 7 days.
+- **A fix** in a new release. We'll credit you in the release notes unless you'd
+  rather stay anonymous.
 
 ## Scope
 
 In scope:
-- The shipped ThreatStrike Legion binary (current and one previous version).
+- The ThreatStrike Legion app (the current version and the one before it).
 
 Out of scope:
-- Third-party tools the app invokes (`nmap`, `ffuf`, `hydra`, etc.) - report
-  those upstream.
-- Third-party AI providers (Anthropic, OpenAI, Google) - report to them.
-- Issues that require an attacker to already have local root on the user's
-  machine.
+- Third-party tools the app invokes (`nmap`, `ffuf`, `hydra`, etc.). Report
+  those to their own projects.
+- Third-party AI providers (Anthropic, OpenAI, Google). Report to them.
+- Anything that only works if the attacker already has root on the machine.
 
 ## Bounty
 

@@ -186,7 +186,7 @@ The choice you make determines what data leaves your device:
 - **Local LLM** (via any OpenAI-compatible endpoint you point the
   Software at, including Ollama, LM Studio, vLLM, or llama.cpp) -
   governed by the terms of whichever software and model you have
-  installed locally (for example, https://ollama.com/legal/terms). When
+  installed locally (for example, https://ollama.com/terms). When
   using a local model, no data leaves your device through the Software.
 
 WHEN YOU SELECT A CLOUD AI ENGINE (Claude API, Claude CLI, OpenAI, or

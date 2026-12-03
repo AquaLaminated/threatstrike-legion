@@ -1,35 +1,39 @@
-# ThreatStrike Legion - Gallery
+# Screenshots
 
-Screenshots of the app, captured on macOS.
+Taken on macOS in June 2026 on an earlier build, so tool counts are lower than in
+the current version. The targets are practice machines.
 
-### 01. Engagement overview
+### 1. Engagement overview
 ![Engagement overview](./01-overview.png)
-Risk posture, host / service / credential counts, and the live service list for the whole engagement in one view.
+Severity counts, hosts and services for one engagement.
 
-### 02. Evidence-backed findings
+### 2. Findings
 ![Findings](./02-findings.png)
-Each finding confidence-scored and tied to the proof: OS command injection, SUID-to-root overflow, planted backdoors.
+Each finding has a severity, a confidence score and the reason behind the score.
 
-### 03. One-click report
+### 3. Report
 ![Report](./03-report.png)
-An AI-drafted pentest report (executive summary, severity breakdown, per-finding detail), exported to HTML or PDF.
+An AI-drafted report, ready to export to HTML or PDF.
 
-### 04. Metasploit, built in
+### 4. Metasploit
 ![Metasploit](./04-metasploit.png)
-A live network scan, module browser, and msfconsole in one workspace, with no hand-rolled setup.
+Network scan, module browser, hosts and console in one screen.
 
-### 05. Every tool, organized
+### 5. Tool categories
 ![Red team categories](./05-red-team.png)
-The offensive toolkit across ten categories with install status at a glance. One toggle swaps the whole app to blue-team mode.
+The red team tools and which ones are installed. The current version adds a Cloud
+category. The switch at the top right changes to blue team.
 
-### 06. Every flag is a field
-![sqlmap runner](./06-sqlmap.png)
-sqlmap as a form (level, risk, enumerate, dump, OS shell), showing the exact command before you run it.
+### 6. A tool form
+![sqlmap form](./06-sqlmap.png)
+sqlmap as a form. The CMD line shows the exact command before you run it.
 
-### 07. Reverse-shell generator
-![Reverse shell](./07-reverse-shell.png)
-Set LHOST / LPORT / shell and copy a ready payload in any flavor (bash, nc, socat, PHP), with a one-click nc listener.
+### 7. Reverse shell generator
+![Reverse shell generator](./07-reverse-shell.png)
+Set your address, port and shell, then copy a payload. A button starts the `nc`
+listener.
 
-### 08. Offline reference library
-![GTFOBins](./08-gtfobins.png)
-GTFOBins, LOLBAS, WADComs, payloads, dorks, a CVE browser, and a CyberChef-lite, all searchable offline.
+### 8. Reference library
+![GTFOBins in the reference library](./08-gtfobins.png)
+GTFOBins, LOLBAS, WADComs, payloads and dorks work offline. CVE search goes online
+for new data.
