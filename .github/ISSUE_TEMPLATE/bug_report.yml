@@ -1,20 +1,22 @@
 name: Bug report
-description: Something in ThreatStrike Legion isn't working the way it should.
+description: Something in Legion isn't working.
 title: "[bug] "
 labels: ["bug"]
 body:
   - type: markdown
     attributes:
       value: |
-        Thanks for taking the time to file a bug. For **security** issues, please
-        do NOT open a public issue — see [SECURITY.md](../blob/main/SECURITY.md).
+        Found a **security** problem? Please don't post it here. Follow
+        [SECURITY.md](https://github.com/AquaLaminated/threatstrike-legion/blob/main/SECURITY.md) instead.
+
+        Issues are public, so remove client names, IPs and passwords first.
 
   - type: input
     id: version
     attributes:
       label: Legion version
       description: Visible in Settings → About.
-      placeholder: "0.2.0"
+      placeholder: "0.6.1"
     validations:
       required: true
 
@@ -35,7 +37,7 @@ body:
     id: os_version
     attributes:
       label: OS version
-      placeholder: "macOS 14.5, Debian 13, etc."
+      placeholder: "macOS 15.5, Debian 13, etc."
     validations:
       required: true
 

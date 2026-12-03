@@ -1,5 +1,5 @@
 name: Feature request
-description: Suggest an idea, a new tool, or a workflow Legion should support.
+description: Suggest a feature or a tool to add.
 title: "[idea] "
 labels: ["enhancement"]
 body:
@@ -7,7 +7,7 @@ body:
     id: problem
     attributes:
       label: What problem are you trying to solve?
-      description: Describe the pain. Not the proposed solution yet.
+      description: Just the problem for now. Your idea goes in the next box.
     validations:
       required: true
 
@@ -15,7 +15,7 @@ body:
     id: idea
     attributes:
       label: Your idea
-      description: How you'd like Legion to solve it. Be concrete if you can.
+      description: How should Legion solve it? Be specific if you can.
     validations:
       required: true
 
