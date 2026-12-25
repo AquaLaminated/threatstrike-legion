@@ -51,11 +51,12 @@ follows:
   active on up to three (3) devices you personally own and control. Each license
   term is one (1) year; see *Renewal and cancellation* below.
 
-- **Team License ($1,999/year).** An annual license for teams and organizations.
-  Permitted uses include all Consultant-license uses plus multi-seat deployment,
-  MSSP/MSP engagements, and internal corporate security assessments. A Team
-  license key may be active on up to ten (10) devices within your organization.
-  Each license term is one (1) year; see *Renewal and cancellation* below.
+- **Team License ($1,999.99/year).** An annual license for teams and
+  organizations. Permitted uses include all Consultant-license uses plus
+  multi-seat deployment, MSSP/MSP engagements, and internal corporate security
+  assessments. A Team license key may be active on up to ten (10) devices within
+  your organization. Each license term is one (1) year; see *Renewal and
+  cancellation* below.
 
 You may release ("deactivate") a device from within the Software to free that
 activation for use on a different device. Licensor may issue updated seat counts

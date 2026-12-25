@@ -73,7 +73,7 @@ watermark.
 | --- | --- | --- | --- |
 | Personal | $99.99/year | 3 | Labs, CTFs and learning. No paid work. |
 | Consultant | $499.99/year | 3 | Paid client work and bug bounties |
-| Team | $1,999/year | 10 | Teams, MSPs and internal security work |
+| Team | $1,999.99/year | 10 | Teams, MSPs and internal security work |
 
 Pay by card, Apple Pay, Google Pay or crypto on the
 [pricing page](https://www.threatstrike.ai/pricing.html). Your key is emailed
