@@ -4,18 +4,18 @@ Copyright (c) 2026 ThreatStrike LLC. All rights reserved.
 ThreatStrike Legion is proprietary commercial software. Source code is NOT
 distributed with this repository, with the compiled binary, or anywhere else.
 
-You may install and use one (1) copy of the official binary distribution on
-devices you personally own and control, subject to the End User License
-Agreement (the "EULA") in EULA.md of this repository (also available at
-https://www.threatstrike.ai/eula.html).
+You may install and use the official binary distribution only as permitted by
+the End User License Agreement (the "EULA") in EULA.md of this repository
+(also available at https://www.threatstrike.ai/eula.html). The EULA sets the
+license types, permitted uses, and the number of devices for each license. If
+this summary and the EULA differ, the EULA controls.
 
-AI FEATURES: The Software supports four AI engine modes: Claude (via
-the Claude Code CLI or an Anthropic API key), OpenAI / ChatGPT, Google
-Gemini, and any local OpenAI-compatible endpoint (Ollama, LM Studio,
-vLLM, llama.cpp). When you select a cloud provider, your engagement
-context (target hostnames, command output, prompt text, finding
-summaries) is transmitted to that provider. See EULA §6 for the full
-disclosure and links to each provider's terms.
+AI FEATURES: The Software's optional AI features can transmit your
+engagement context (for example target hostnames, command output, prompt
+text, credentials that appear in output, and findings) to a third-party AI
+provider. The AI operator can do this even when a local model is selected.
+See EULA §6 for the supported engines, the full disclosure, and links to
+each provider's terms.
 
 You may not, in whole or in part:
   - copy, redistribute, sublicense, sell, rent, or lease the software;

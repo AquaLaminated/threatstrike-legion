@@ -3,7 +3,7 @@
 > This is a copy of the agreement published at
 > <https://threatstrike.ai/eula.html>.
 
-Effective May 26, 2026 · Last updated November 11, 2026
+Effective May 26, 2026 · Last updated December 24, 2026
 
 This Agreement governs your use of ThreatStrike Legion, a desktop pentest
 workstation for macOS and Linux (the "Software"). It also covers the
@@ -22,13 +22,15 @@ license types that you activate inside the Software. Subject to your compliance
 with this Agreement, Licensor (ThreatStrike LLC) grants you a limited,
 non-exclusive, non-transferable, non-sublicensable, revocable license to install
 and use the Software solely for your own internal use on devices you personally
-own and control, as follows:
+own and control (or, for a Team license, devices within your organization), as
+follows:
 
 - **Free Trial.** When you activate a trial, Licensor grants you the license
   described above to use the full Software for an evaluation period of three (3)
-  days from activation. One trial is available per device, and no payment
-  information is required to begin. When the trial period ends, the Software
-  stops functioning until you purchase and activate a paid license.
+  days from activation. Reports generated during a trial carry a ThreatStrike
+  watermark. One trial is available per device, and no payment information is
+  required to begin. When the trial period ends, the Software stops functioning
+  until you purchase and activate a paid license.
 
 - **Personal License ($99.99/year).** An annual license for non-commercial use
   only. Permitted uses include personal labs, Capture-the-Flag competitions,
@@ -104,17 +106,19 @@ device, and a random one-time value. When you start a trial it also sends a
 one-way hashed device fingerprint, computed on your device from the machine ID,
 network hardware (MAC) addresses, host name, operating system, and processor
 type, so that only one trial is issued per device; the underlying values are
-never sent. The licensing service also sees the IP address each request comes
-from. The Software does not transmit your engagement data, credentials, targets,
-scans, or findings for licensing. If the Software cannot reach the licensing
-service, a paid license keeps working for up to fourteen (14) days after its
-last successful check (two (2) days for a trial). The data involved is described
-in our [Privacy Policy](https://threatstrike.ai/privacy-policy.html). You will
-not circumvent, disable, tamper with, or attempt to defeat the Software's
-licensing, activation, device-limit, or validation mechanisms, and you will not
-use a license key you are not authorized to use. Licensor may suspend or revoke
-any license that is shared beyond its permitted device count, obtained
-fraudulently, charged back, or otherwise used in breach of this Agreement.
+never sent. The six-hour check, the one-time value, and the device fingerprint
+apply to version 0.7 and later of the Software. The licensing service also sees
+the IP address each request comes from. The Software does not transmit your
+engagement data, credentials, targets, scans, or findings for licensing. If the
+Software cannot reach the licensing service, a paid license keeps working for up
+to fourteen (14) days after its last successful check (two (2) days for a
+trial). The data involved is described in our [Privacy
+Policy](https://threatstrike.ai/privacy-policy.html). You will not circumvent,
+disable, tamper with, or attempt to defeat the Software's licensing, activation,
+device-limit, or validation mechanisms, and you will not use a license key you
+are not authorized to use. Licensor may suspend or revoke any license that is
+shared beyond its permitted device count, obtained fraudulently, charged back,
+or otherwise used in breach of this Agreement.
 
 **Payments.** Paid licenses are sold through Licensor's third-party payment
 processors: Stripe, for cards and the other payment methods its checkout offers,
@@ -238,21 +242,27 @@ The Software supports six AI engine modes, selected by you in Settings. The
 choice you make determines what data leaves your device:
 
 - Claude CLI (via the Claude Code CLI, signed in to your own Claude plan) and
-  Claude API (via an Anthropic API key), governed by Anthropic's Usage Policy
-  and Consumer / Commercial Terms.
+  Claude API (via an Anthropic API key), governed by Anthropic's [Usage
+  Policy](https://www.anthropic.com/legal/aup) and
+  [Consumer](https://www.anthropic.com/legal/consumer-terms) /
+  [Commercial](https://www.anthropic.com/legal/commercial-terms) Terms.
 
-- OpenAI / ChatGPT (via an OpenAI API key), governed by OpenAI's Terms of Use
-  and Usage Policies.
+- OpenAI / ChatGPT (via an OpenAI API key), governed by OpenAI's [Terms of
+  Use](https://openai.com/policies/terms-of-use/) and [Usage
+  Policies](https://openai.com/policies/usage-policies/).
 
 - Google Gemini (via a Google AI Studio API key, using Google's
-  OpenAI-compatible endpoint), governed by Google's Generative AI Terms and the
-  Gemini API Additional Terms.
+  OpenAI-compatible endpoint), governed by Google's [Generative AI
+  Terms](https://policies.google.com/terms/generative-ai) and the [Gemini API
+  Additional Terms](https://ai.google.dev/gemini-api/terms).
 
 - Local LLM (via an OpenAI-compatible server running on the same computer, such
   as Ollama, LM Studio, vLLM, or llama.cpp), governed by the terms of whichever
-  software and model you have installed locally (for example, Ollama Terms). The
-  Software only accepts a local (loopback) address for this engine. When using a
-  local model, no data leaves your device through the Software.
+  software and model you have installed locally (for example, [Ollama
+  Terms](https://ollama.com/terms)). The Software only accepts a local
+  (loopback) address for this engine. Chat, output explanations, and report
+  drafting that use this engine send no data off your device. This engine does
+  not run the AI operator; see "AI operator engine" below.
 
 - opencode (via the opencode command-line tool, which you install and configure
   yourself). Your engagement context goes to whichever model provider you have
@@ -267,13 +277,33 @@ credentials captured during the engagement, and the text of any prompt you send.
 Credentials stored in the OS keychain are not sent to AI providers
 automatically, but their plaintext may appear in command output or other
 engagement context that is sent. If your engagement scope or contract prohibits
-sending engagement data to a third-party processor, choose the Local LLM engine.
+sending engagement data to a third-party processor, choose the Local LLM engine
+and do not use the AI operator.
+
+**AI operator engine.** The OpenAI, Gemini, and Local LLM engines power chat,
+output explanations, and report drafting only. They do not run the AI operator
+or the Software's other agent features, such as automated evidence screenshots.
+When any engine other than opencode is selected, those features run through the
+Claude CLI and send engagement context to Anthropic, EVEN IF YOU HAVE SELECTED
+THE LOCAL LLM ENGINE. When opencode is selected, the main agent runs through
+opencode and sends engagement context to the model provider you have configured
+there, but helper agents that it starts and automated evidence screenshots still
+run through the Claude CLI and send engagement context to Anthropic.
+
+**Software versions.** This Section describes version 0.7 and later of the
+Software. In earlier versions, the opencode engine is not available, the AI
+operator always runs through the Claude CLI, and the Local LLM engine also
+accepts an address on your private network, in which case your engagement
+context is sent to that computer.
 
 **AI operator actions.** The Software's AI operator can run tools and commands
-on your behalf. By default it asks for your approval; if you turn on automatic
-execution, it may run commands without asking each time. You are responsible for
-every command the Software runs at your direction, including commands run
-automatically, and for keeping that activity within your authorized scope.
+on your behalf. By default it asks for your approval before each shell command
+it runs. Browser actions, finding validators, and MCP servers that you add do
+not ask for approval in this way, and in versions before 0.7 neither do helper
+agents that the AI operator starts. If you turn on automatic execution, it may
+run commands without asking each time. You are responsible for every command the
+Software runs at your direction, including commands run automatically, and for
+keeping that activity within your authorized scope.
 
 AI output is non-deterministic and may be incomplete, incorrect, or fabricated
 ("hallucinated"). The Software's AI agent may misclassify findings, miss
